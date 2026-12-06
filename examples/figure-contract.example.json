@@ -1,0 +1,223 @@
+{
+  "schema": "theia-figure/FigureContract@1",
+  "figure_id": "roast-loop",
+  "revision": 1,
+  "brief": {
+    "question": "看出杯測未通過時批次如何回到烘焙曲線調整，以及哪些資料會寫入批次紀錄。",
+    "takeaway": "以杯測結果決定是否回調曲線，並把探針與杯測資料寫入同一批次紀錄，可追溯每次調整。"
+  },
+  "evidence": [
+    {
+      "type": "draft-note",
+      "where": "process-draft.md#roast",
+      "note": "曲線調整規則；數據為虛構示例"
+    }
+  ],
+  "sheet": {
+    "width_mm": 170,
+    "ratio": "wide",
+    "dpi": 600,
+    "fill": "#FFFFFF"
+  },
+  "structure": {
+    "pattern": "cycle",
+    "focal": "roast",
+    "order": ["intake", "roast", "probe", "cool", "pack", "cup", "log"],
+    "panels": 2,
+    "breathing": "airy"
+  },
+  "style_choice": "blueprint-clean",
+  "style_origin": "preset",
+  "nodes": [
+    {
+      "key": "intake",
+      "title": "生豆入料",
+      "form": "box",
+      "panel": "a",
+      "weight": "support",
+      "gates": [
+        {"key": "out", "edge": "right"}
+      ]
+    },
+    {
+      "key": "roast",
+      "title": "烘焙滾筒",
+      "form": "tube",
+      "panel": "a",
+      "weight": "lead",
+      "gates": [
+        {"key": "in", "edge": "left"},
+        {"key": "out", "edge": "right"},
+        {"key": "adjust", "edge": "bottom"}
+      ]
+    },
+    {
+      "key": "probe",
+      "title": "豆溫探針",
+      "form": "note",
+      "panel": "a",
+      "weight": "minor",
+      "gates": [
+        {"key": "sense", "edge": "left"},
+        {"key": "send", "edge": "right"}
+      ]
+    },
+    {
+      "key": "cool",
+      "title": "冷卻盤",
+      "form": "box",
+      "panel": "a",
+      "weight": "support",
+      "gates": [
+        {"key": "in", "edge": "left"},
+        {"key": "out", "edge": "right"}
+      ]
+    },
+    {
+      "key": "pack",
+      "title": "包裝工位",
+      "form": "box",
+      "panel": "a",
+      "weight": "support",
+      "gates": [
+        {"key": "in", "edge": "left"},
+        {"key": "out", "edge": "right"}
+      ]
+    },
+    {
+      "key": "cup",
+      "title": "杯測判定",
+      "form": "diamond",
+      "panel": "a",
+      "weight": "support",
+      "gates": [
+        {"key": "in", "edge": "left"},
+        {"key": "pass", "edge": "right"},
+        {"key": "fail", "edge": "bottom"}
+      ]
+    },
+    {
+      "key": "log",
+      "title": "批次紀錄",
+      "form": "note",
+      "panel": "b",
+      "weight": "minor",
+      "gates": [
+        {"key": "write", "edge": "left"}
+      ]
+    }
+  ],
+  "links": [
+    {
+      "key": "l_intake_roast",
+      "start": "intake.out",
+      "end": "roast.in",
+      "role": "flow",
+      "caption": "批次入料",
+      "stroke": "solid",
+      "tip": "single"
+    },
+    {
+      "key": "l_roast_probe",
+      "start": "roast.out",
+      "end": "probe.sense",
+      "role": "support",
+      "caption": "即時豆溫",
+      "stroke": "solid",
+      "tip": "none"
+    },
+    {
+      "key": "l_probe_log",
+      "start": "probe.send",
+      "end": "log.write",
+      "role": "support",
+      "caption": "溫度曲線",
+      "stroke": "dashed",
+      "tip": "single"
+    },
+    {
+      "key": "l_roast_cool",
+      "start": "roast.out",
+      "end": "cool.in",
+      "role": "flow",
+      "caption": "下豆冷卻",
+      "stroke": "solid",
+      "tip": "single"
+    },
+    {
+      "key": "l_cool_pack",
+      "start": "cool.out",
+      "end": "pack.in",
+      "role": "flow",
+      "caption": "裝袋",
+      "stroke": "solid",
+      "tip": "single"
+    },
+    {
+      "key": "l_pack_cup",
+      "start": "pack.out",
+      "end": "cup.in",
+      "role": "flow",
+      "caption": "留樣",
+      "stroke": "solid",
+      "tip": "single"
+    },
+    {
+      "key": "l_cup_log",
+      "start": "cup.pass",
+      "end": "log.write",
+      "role": "support",
+      "caption": "通過紀錄",
+      "stroke": "solid",
+      "tip": "single"
+    },
+    {
+      "key": "l_cup_adjust",
+      "start": "cup.fail",
+      "end": "roast.adjust",
+      "role": "return",
+      "caption": "調整曲線",
+      "stroke": "dashed",
+      "tip": "single"
+    }
+  ],
+  "clusters": [
+    {
+      "key": "line",
+      "title": "處理線",
+      "members": ["intake", "roast", "probe", "cool", "pack", "cup"]
+    },
+    {
+      "key": "record",
+      "title": "追溯",
+      "members": ["log"]
+    }
+  ],
+  "palette": [
+    {"use": "main", "hex": "#1F5C8B"},
+    {"use": "return", "hex": "#C2410C"},
+    {"use": "support", "hex": "#2F7D5B"},
+    {"use": "neutral", "hex": "#6B7280"},
+    {"use": "wash", "hex": "#EEF2F6"}
+  ],
+  "type_scale": {
+    "face": "Noto Sans TC",
+    "body_pt": 6,
+    "caption_pt": 5,
+    "panel_pt": 8
+  },
+  "export": {
+    "formats": ["png", "svg", "json"],
+    "naming": "roast-loop/v1/figure.{ext}"
+  },
+  "limits": {
+    "cannot_show": [
+      "不得暗示杯測可預測生豆含水率",
+      "不得畫出自動修改曲線的閉環"
+    ],
+    "never_connect": [
+      "cup.pass -> roast.adjust",
+      "probe.send -> pack.in"
+    ]
+  }
+}
