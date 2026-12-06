@@ -3,7 +3,7 @@ name: theia-figure
 description: "把研究內容編譯成可驗收的學術圖：先定義讀者問題與證據骨架，再寫圖稿契約、生成或重繪示意圖、統計圖與熱圖，最後逐節點審核並可轉成可編輯 PPT。Use when the user asks for academic figure planning, journal-style schematics, mechanism diagrams, statistical plots, heatmaps, figure audits, or editable PPTX conversion. 觸發詞：論文配圖、科研繪圖、學術圖表、示意圖、統計圖、熱圖、可編輯 PPT、圖稿契約、FigureContract、圖表風格、期刊風格、期刊規範、機制圖、箭頭、nature。"
 license: MIT
 metadata:
-  version: "1.0.1"
+  version: "1.1.0"
   language: "zh-TW"
   tags: [research-figures, figure-contract, data-visualization, journal-style, pptx]
 ---
