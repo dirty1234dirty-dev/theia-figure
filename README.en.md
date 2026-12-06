@@ -79,10 +79,10 @@ The first prompt runs the full pipeline. The second validates the data before ap
 ## Demo
 
 <p align="center">
-  <a href="assets/demo.mp4"><img src="assets/demo.gif" alt="Theia Figure · Academic Figure Workbench 15-second autoplay demo" width="100%"></a>
+  <a href="assets/demo.mp4"><img src="assets/demo.webp" alt="Theia Figure · Academic Figure Workbench 15-second autoplay demo" width="100%"></a>
 </p>
 
-<sub>The GIF loops automatically. Click it to open the MP4 with audio (1280×720).</sub>
+<sub>The 960×540, 20 fps WebP loops automatically. Click it to open the MP4 with audio (1280×720).</sub>
 
 ## How auto-trigger works
 
@@ -130,7 +130,7 @@ theia-figure/
 │   ├── banner.jpg                  # 1600×500 series banner
 │   ├── demo.png                    # 1792×1024 key visual
 │   ├── demo.mp4                    # 15-second, 720p demo (with audio)
-│   └── demo.gif                    # 15-second autoplay GIF (8 fps)
+│   └── demo.webp                    # 15-second autoplay WebP (20 fps)
 ├── references/
 │   ├── figure-contract.md          # Reader question, canvas, contract, edge gates
 │   ├── style-profiles.md           # Four styles, six previews, journal and stats rules
