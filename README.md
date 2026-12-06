@@ -9,6 +9,8 @@
   <img alt="MIT" src="https://img.shields.io/badge/license-MIT-22C55E?style=flat-square">
 </p>
 
+<p align="center"><a href="README.en.md">English</a> · <b>繁體中文</b></p>
+
 # Theia Figure · 論文配圖工作台
 
 > Mousai Atelier（繆思工坊）系列第 04 個專案 · 由 [OLITHM](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=theia-figure) 製作。
