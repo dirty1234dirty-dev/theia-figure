@@ -198,3 +198,14 @@ Mousai Atelier 是 [OLITHM](https://olithm.com/?utm_source=github&utm_medium=rep
 ## English summary
 
 Theia Figure is a standalone Agent Skill for academic figures, from reader-question analysis to a figure contract, rendering, visual review, and optional editable PPTX. It ships a nine-stage workflow with explicit completion conditions, four style presets plus reference adaptation, a hash-bound review record, and statistical figure rules. It works without any other project or external service, degrading to contracts, drawing instructions, and checklists when image tools are unavailable. Licensed MIT.
+
+---
+
+<details>
+<summary>🔎 關鍵詞 / Keywords：論文配圖 Agent Skill · 科研繪圖 · 可編輯 PPTX（點開展開）</summary>
+
+**繁中**：論文配圖技能、科研繪圖 Agent Skill、學術圖表、示意圖、機制圖、統計圖、熱圖、圖稿契約、期刊風格、期刊規範、可編輯 PPTX、論文插圖
+
+**English**: scientific figure agent skill · journal-style schematics · mechanism diagrams · statistical plots · heatmaps · figure audit · editable pptx · research visualization · academic figures
+
+</details>
