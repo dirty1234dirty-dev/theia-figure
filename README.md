@@ -10,7 +10,7 @@
   <a href="https://github.com/dirty1234dirty-dev/theia-figure"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-theia--figure-0D1117?style=flat-square&logo=github&logoColor=white"></a>
   <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=theia-figure"><img alt="OLITHM" src="https://img.shields.io/badge/OLITHM-olithm.com-4F9DFF?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <img alt="Agent Skill" src="https://img.shields.io/badge/Agent%20Skill-Mousai%20Atelier-8B5CF6?style=flat-square">
-  <img alt="MIT" src="https://img.shields.io/badge/license-MIT-22C55E?style=flat-square">
+  <img alt="AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-3DA639?style=flat-square">
   <img alt="Version" src="https://img.shields.io/badge/version-1.1.0-blue?style=flat-square">
 </p>
 
@@ -157,7 +157,7 @@ theia-figure/
 ├── README.md                     # This page (English)
 ├── README.zh-TW.md               # Traditional Chinese guide
 ├── README.zh-CN.md               # Simplified Chinese guide
-├── LICENSE                         # MIT
+├── LICENSE                         # AGPL-3.0
 ├── assets/
 │   ├── banner.jpg                  # 1600×500 series banner
 │   ├── demo.png                    # 1792×1024 key visual
@@ -186,7 +186,7 @@ You can change:
 
 Keep these invariants:
 
-- Keep the single-line `description` and `license: MIT` frontmatter shape.
+- Keep the single-line `description` and `license: AGPL-3.0` frontmatter shape.
 - Keep the rules that edge endpoints must exist and old PASS records are invalidated.
 - Keep the hash-bound review design; without it, review becomes a promise.
 
@@ -231,7 +231,7 @@ If this project saves you time, star it, share it with someone who needs it, or 
 
 ## License
 
-MIT. See [LICENSE](LICENSE). You may use, modify, and redistribute this skill; keep the copyright and permission notice.
+AGPL-3.0. See [LICENSE](LICENSE). You may use, modify, and redistribute this skill under the GNU Affero General Public License v3.0; if you make a modified version available over a network, you must offer its corresponding source.
 
 ## Made by OLITHM
 

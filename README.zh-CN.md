@@ -6,7 +6,7 @@
   <a href="https://github.com/dirty1234dirty-dev/theia-figure"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-theia--figure-0D1117?style=flat-square&logo=github&logoColor=white"></a>
   <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=theia-figure"><img alt="OLITHM" src="https://img.shields.io/badge/OLITHM-olithm.com-22D3EE?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <img alt="Agent Skill" src="https://img.shields.io/badge/Agent%20Skill-Mousai%20Atelier-8B5CF6?style=flat-square">
-  <img alt="MIT" src="https://img.shields.io/badge/license-MIT-22C55E?style=flat-square">
+  <img alt="AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-3DA639?style=flat-square">
 </p>
 
 <p align="center"><a href="README.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <b>简体中文</b></p>
@@ -140,7 +140,7 @@ theia-figure/
 ├── README.md                     # English guide
 ├── README.zh-TW.md               # 你在读的这一页
 ├── README.zh-CN.md               # 简体中文版
-├── LICENSE                         # MIT
+├── LICENSE                         # AGPL-3.0
 ├── assets/
 │   ├── banner.jpg              # 1600×500 系列 banner
 │   ├── demo.png                    # 1792×1024 主视觉
@@ -171,7 +171,7 @@ Theia Figure 是 Mousai Atelier 系列的一员，但完全独立：自带 LICEN
 
 不要破坏：
 
-- frontmatter 的 `name`、`description` 单行格式与 `license: MIT`。
+- frontmatter 的 `name`、`description` 单行格式与 `license: AGPL-3.0`。
 - 「边的两端必须存在」与「旧 PASS 一律作废」两条硬规则。
 - 审核记录与文件哈希绑定的设计；拿掉它，审核就变成口头保证。
 - 不加入对其他技能或付费服务的硬依赖。
@@ -226,11 +226,11 @@ Mousai Atelier 是 [OLITHM](https://olithm.com/?utm_source=github&utm_medium=rep
 
 ## 授权
 
-本项目以 MIT 授权发布。所有文本、示例与程序均为原创；项目内不含其他项目的代码，也不标注来源。可自由使用、修改与再发布，请保留本项目的授权声明。
+本项目以 GNU AGPL-3.0 授权发布。所有文本、示例与程序均为原创；项目内不含其他项目的代码，也不标注来源。可自由使用、修改与再发布；若将修改版作为网络服务提供，必须依 AGPL 提供对应源码。
 
 ## English summary
 
-Theia Figure is a standalone Agent Skill for academic figures, from reader-question analysis to a figure contract, rendering, visual review, and optional editable PPTX. It ships a nine-stage workflow with explicit completion conditions, four style presets plus reference adaptation, a hash-bound review record, and statistical figure rules. It works without any other project or external service, degrading to contracts, drawing instructions, and checklists when image tools are unavailable. Licensed MIT.
+Theia Figure is a standalone Agent Skill for academic figures, from reader-question analysis to a figure contract, rendering, visual review, and optional editable PPTX. It ships a nine-stage workflow with explicit completion conditions, four style presets plus reference adaptation, a hash-bound review record, and statistical figure rules. It works without any other project or external service, degrading to contracts, drawing instructions, and checklists when image tools are unavailable. Licensed AGPL-3.0.
 
 ---
 
